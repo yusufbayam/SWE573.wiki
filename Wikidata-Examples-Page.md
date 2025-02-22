@@ -8,3 +8,31 @@ SELECT ?president ?presidentLabel ?birthplaceLabel WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 ```
+
+# Second example
+* This query gets people with occupations(P106) composer(Q36834), musician(Q639669) and pianist(Q486748) and educated at(P69) Leipzig Univerity(Q154804). The results objects should have all three of the occupations. Therefore the queries are combined with AND relation. 
+
+```
+SELECT ?item ?itemLabel
+WHERE
+{
+  ?item wdt:P106 wd:Q36834,
+                 wd:Q639669,
+                 wd:Q486748;
+        wdt:P69 wd:Q154804.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+```
+
+# Third example
+* This query gets female cats and pictures of them.
+```
+SELECT ?item ?itemLabel ?pic
+WHERE
+{
+  ?item wdt:P31 wd:Q146;
+        wdt:P21 wd:Q43445;
+        wdt:P18 ?pic.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+```
