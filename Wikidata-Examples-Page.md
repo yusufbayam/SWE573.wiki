@@ -36,3 +36,15 @@ WHERE
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 ```
+
+# Fourth example
+
+* This query get instances(P31) of automobile model(Q3231690) where manufacturer(P176) is Porsche(Q40993). Lists with labels and images of the result.
+```
+SELECT ?item ?itemLabel ?pic WHERE {
+  ?item wdt:P31 wd:Q3231690;
+        wdt:P176 wd:Q40993;
+        wdt:P18 ?pic.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+```
