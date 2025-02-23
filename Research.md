@@ -1,4 +1,3 @@
-# Research
 ## Wikidata
 ### What is Wikidata?
 * Wikidata is a form of structured data collection which is collaborative, free and open source.
