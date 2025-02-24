@@ -1,5 +1,3 @@
-- Mockup links and documents should be here.
-
 ### Register page
 ![Register](https://github.com/user-attachments/assets/c823c35e-b31b-4425-9094-74a824610a09)
 
