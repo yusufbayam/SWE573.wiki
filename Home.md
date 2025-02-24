@@ -1,1 +1,1 @@
-Welcome to the SWE573 wiki!
+Welcome to the SWE573 Software Development Practice wiki!
