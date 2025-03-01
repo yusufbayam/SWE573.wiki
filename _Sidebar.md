@@ -2,6 +2,7 @@
 ### **:house:** [HOME](https://github.com/yusufbayam/SWE573/wiki)
 ### **🎠** Project
 * [Elicitation Questions](https://github.com/yusufbayam/SWE573/wiki/Elicitation-Questions) 
+* [Requirements Specification Document](https://github.com/yusufbayam/SWE573/wiki/Requirements-Specification-Document) 
 * [Mockups](https://github.com/yusufbayam/SWE573/wiki/Mockups)
 ### **:page_facing_up:** [Research](https://github.com/yusufbayam/SWE573/wiki/Research)
 * [Wikidata](https://github.com/yusufbayam/SWE573/wiki/Research#wikidata)
