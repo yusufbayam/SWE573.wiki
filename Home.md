@@ -9,6 +9,9 @@ Welcome to the SWE573 Software Development Practice wiki!
 ## Project Diagrams
 * [Sequence Diagrams](https://github.com/yusufbayam/SWE573/wiki/Sequence-Diagrams)
 
+## Project Plan
+* [Project Plan](https://github.com/yusufbayam/SWE573/wiki/Project-Plan)
+
 # Research
 * [Wikidata](https://github.com/yusufbayam/SWE573/wiki/Research#wikidata)
 * [Wikidata examples](https://github.com/yusufbayam/SWE573/wiki/Wikidata-Examples-Page)
