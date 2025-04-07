@@ -1,2 +1,3 @@
-[ConnectTheDots-ProjectPlan.pdf](https://github.com/user-attachments/files/19402258/ConnectTheDotsOnePage.pdf)
-![ConnectTheDotsOnePage](https://github.com/user-attachments/assets/b1f41639-ca89-48fb-92f0-f1ea4da6f330)
+[ConnectTheDots-ProjectPlan.pdf](https://github.com/user-attachments/files/19631353/ConnectTheDotsOnePageV2.pdf)
+
+![ConnectTheDotsOnePage](https://github.com/user-attachments/assets/9c943d8a-82ee-4458-a1a5-6c4c30e590ff)
