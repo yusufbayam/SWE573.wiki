@@ -16,3 +16,6 @@ Welcome to the SWE573 Software Development Practice wiki!
 * [Wikidata](https://github.com/yusufbayam/SWE573/wiki/Research#wikidata)
 * [Wikidata examples](https://github.com/yusufbayam/SWE573/wiki/Wikidata-Examples-Page)
 
+# Final Deliverables
+* [Final Deliverables Table](https://github.com/yusufbayam/SWE573/wiki/Final-Deliverables)
+
