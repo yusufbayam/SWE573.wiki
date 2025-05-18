@@ -3,3 +3,4 @@
 | Deployed application     | Link to deployed app on AWS | [Connect The Dots - Login](http://54.163.77.79:3000/login) |
 | Release    | Release v0.9     |   [Connect The Dots Release v0.9](https://github.com/yusufbayam/SWE573/releases/tag/v0.9) |
 | Report | Final report of the Connect The Dots project     |   [Placeholder](Placeholder) |
+| Demo video | Video demo of Connect The Dots platform |   [Demo Link](https://drive.google.com/file/d/1JHWE5IxB6u7LavW9kDjLKv4dE-nkMx0F/view?usp=sharing) |
