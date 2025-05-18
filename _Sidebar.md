@@ -9,3 +9,4 @@
 ### **:page_facing_up:** [Research](https://github.com/yusufbayam/SWE573/wiki/Research)
 * [Wikidata](https://github.com/yusufbayam/SWE573/wiki/Research#wikidata)
 * [Wikidata examples page](https://github.com/yusufbayam/SWE573/wiki/Wikidata-Examples-Page)
+### [Final Deliverables](https://github.com/yusufbayam/SWE573/wiki/Final-Deliverables)
